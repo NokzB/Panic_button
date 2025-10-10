@@ -7,3 +7,6 @@ Flask-Limiter
 Flask-Talisman
 marshmallow
 python-dotenv
+urequests 
+network
+machine
